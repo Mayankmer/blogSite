@@ -8,8 +8,10 @@ import Input from "./Input";
 import PostCard from "./Postcard";
 import Signup from "./SignUp";
 import Select from "./Select";
-import Protected from "./AuthLayout";
+import AuthLayout from "./AuthLayout";
 import RTE from "./RTE";
+import Login from "./Login"
+import PostForm from "./post-form/PostForm";
 export{
     Header, 
     Footer,
@@ -21,6 +23,8 @@ Input,
 PostCard,
 Signup,
 Select,
-Protected,
+AuthLayout,
 RTE,
+Login,
+PostForm,
 }
