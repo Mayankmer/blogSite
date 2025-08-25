@@ -8,7 +8,7 @@ export class Service{
     constructor(){
         this.client
             .setEndpoint(config.appWriteUrl) 
-            .setProject(config.appWriteBuckedId);
+            .setProject(config.appWriteProjectId);
             this.databases = new Databases(this.client);
             this.storage = new Storage(this.client);
     }
@@ -24,8 +24,8 @@ export class Service{
                         title,
                         content,
                         featuredImage,
-                        userId,
-                        status
+                        status,
+                        userId
                     }
                 )
             } catch (error) {

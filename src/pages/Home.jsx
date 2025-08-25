@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import service from '../appwrite/awConifg'
+import { Container } from '../components'
+
 
 function Home() {
     const [posts, setPosts] = useState([])
